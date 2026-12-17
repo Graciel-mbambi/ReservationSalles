@@ -1,0 +1,6 @@
+# Fichiers générés par Visual Studio et .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
