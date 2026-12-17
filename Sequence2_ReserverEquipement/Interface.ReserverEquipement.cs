@@ -10,7 +10,7 @@ namespace ReservationSalles
     {
         private void EcranReserverEquipement(Etudiant etudiant)
         {
-            Console.WriteLine("Fonctionnalité pas encore développée.");
+            Console.WriteLine("Écran de réservation d'équipement en cours.");  
         }
     }
 }
